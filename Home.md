@@ -1,7 +1,9 @@
-# configuration files in asp.net | web.config | configuration
+# The data you are presented with is merged from the set of files. 
+
+## configuration files in asp.net | web.config | configuration
 https://www.youtube.com/watch?v=0s4u5Camy_E
 
-# Why are application settings read-only in app.config?
+## Why are application settings read-only in app.config?
 
 WebConfigurationManager.AppSettings.Add("MyCustomWebConfigSetting", "test"); // exception
 
