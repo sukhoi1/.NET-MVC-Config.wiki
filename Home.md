@@ -1,8 +1,8 @@
 # Terminology
 
-* Configuration stations;
-* Configuration groups;
-* The data (connection strings) you are presented with is merged from the set of files. 
+* Configuration sections - XML elements that have one or more elements;
+* Configuration groups - elements that have one or more "configuration sections";
+* The data (connection strings) you are presented with is merged from the set of files (machine.config, etc.). 
 
 
 
