@@ -2,7 +2,8 @@
 
 * Configuration sections - XML elements that have one or more elements;
 * Configuration groups - elements that have one or more "configuration sections";
-* The data (connection strings) you are presented with is merged from the set of files (machine.config, etc.). 
+* The data (connection strings) you are presented with is merged from the set of files (machine.config, etc.);
+* How do I resolve “HTTP Error 500.19 - Internal Server Error” on IIS7.0 : http://stackoverflow.com/questions/929131/how-do-i-resolve-http-error-500-19-internal-server-error-on-iis7-0
 
 
 
