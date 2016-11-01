@@ -9,7 +9,9 @@ Web.config
                 <add key="UnobtrusiveJavaScriptEnabled" value="true" />
                 <add key="defaultLanguage" value="C#" />
                 <add key="numeric" value="3" />
-              </appSettings>
+            </appSettings>
+
+Using WebConfigurationManager:
 
             /* 
              * 1. Application Settings
