@@ -1,6 +1,7 @@
 ## Example
 
-`            /*
+` 
+            /*
              * 1. Application Settings
             **/
 
@@ -19,4 +20,5 @@
             var a1 = WebConfigurationManager.GetWebApplicationSection("appSettings");
             var a2 = WebConfigurationManager.GetWebApplicationSection("runtime");
             var a3 = WebConfigurationManager.GetWebApplicationSection("system.web");
-            var a4 = WebConfigurationManager.GetWebApplicationSection("runtime");`
+            var a4 = WebConfigurationManager.GetWebApplicationSection("runtime");
+`
