@@ -23,7 +23,7 @@ Must be supported by a _section definition_ and _handler_ class. The right confi
 
 Handler class:
 
-namespace ConfigMvc.Configuration
+`namespace ConfigMvc.Configuration
 {
     public class NewUserDefaultsSection : ConfigurationSection
     {
@@ -56,4 +56,4 @@ namespace ConfigMvc.Configuration
             set { this["regionCode"] = value; }
         }
     }
-}
+}`
