@@ -13,7 +13,7 @@ Must be supported by a _section definition_ and _handler_ class. The right confi
 
           <configuration>  
             <configSections>
-              <section name="entityFramework" type="System.Data.Entity.Internal.ConfigFile.EntityFrameworkSection />
+              <section name="entityFramework" type="Internal.ConfigFile.EntityFrameworkSection />
               <section name="newUserDefaults" type="ConfigMvc.Configuration.NewUserDefaultsSection" />
             </configSections>
 
