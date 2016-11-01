@@ -8,3 +8,5 @@ The configuration section 'newUserDefaults' cannot be read because it is missing
                be read because it is missing a section declaration -->
                <newUserDefaults name="Custom1" />
           </configuration>
+
+Must be supported by a _section definition_ and _handler_ class.
