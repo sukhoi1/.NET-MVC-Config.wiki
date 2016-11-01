@@ -1,1 +1,1 @@
-## Configuration section (Collection)
+## Example
