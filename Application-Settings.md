@@ -21,3 +21,11 @@
             var a2 = WebConfigurationManager.GetWebApplicationSection("runtime");
             var a3 = WebConfigurationManager.GetWebApplicationSection("system.web");
             var a4 = WebConfigurationManager.GetWebApplicationSection("runtime");
+
+            // exception: can not cast object to string
+            // string displaySetting = a4;
+
+            // exception: The configuration is read only.
+            // WebConfigurationManager.AppSettings.Add("MyCustomWebConfigSetting", "test");
+            // WebConfigurationManager.AppSettings.Add("TestRemove", "B");
+            // WebConfigurationManager.AppSettings.Remove("TestRemove");
