@@ -1,5 +1,7 @@
 ### Example
 
+**Note: **two connection strings with be displayed (one from Machine.config and one from local Web.config).
+
              /*
               * 2. Connection String
              **/
