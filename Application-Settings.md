@@ -1,5 +1,15 @@
 ## Example
 
+Web.config
+
+  <appSettings>
+    <add key="webpages:Version" value="3.0.0.0" />
+    <add key="webpages:Enabled" value="false" />
+    <add key="ClientValidationEnabled" value="true" />
+    <add key="UnobtrusiveJavaScriptEnabled" value="true" />
+    <add key="defaultLanguage" value="C#" />
+    <add key="numeric" value="3" />
+  </appSettings>
 
             /* 
              * 1. Application Settings
