@@ -1,7 +1,9 @@
 ## Example
 
 
-            /* 1. Application Settings */
+            /* 
+             * 1. Application Settings
+            **/
 
             // reading app settings by index
             var index0 = WebConfigurationManager.AppSettings[0];
