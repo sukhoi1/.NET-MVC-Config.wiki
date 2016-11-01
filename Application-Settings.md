@@ -1,6 +1,6 @@
 ## Example
 
-` 
+
             /* 1. Application Settings */
 
             // reading app settings by index
@@ -19,4 +19,3 @@
             var a2 = WebConfigurationManager.GetWebApplicationSection("runtime");
             var a3 = WebConfigurationManager.GetWebApplicationSection("system.web");
             var a4 = WebConfigurationManager.GetWebApplicationSection("runtime");
-`
