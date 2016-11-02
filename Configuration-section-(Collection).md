@@ -3,6 +3,7 @@
 Implementation:
 * ConfigurationSectionGroup
 * ConfigurationSection
+* ConfigurationElementCollection
 
 ## Nested Collections
 
