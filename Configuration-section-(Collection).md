@@ -4,6 +4,7 @@ Implementation:
 * ConfigurationSectionGroup
 * ConfigurationSection
 * ConfigurationElementCollection
+* ConfigurationElement
 
 ## Nested Collections
 
