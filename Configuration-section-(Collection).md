@@ -2,7 +2,7 @@
 
 Implementation:
 * ConfigurationSectionGroup
-* NestedCollectionSection
+* ConfigurationSection
 
 ## Nested Collections
 
