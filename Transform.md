@@ -1,6 +1,4 @@
-# Transformation
-
-https://www.youtube.com/watch?v=p0Wnajs4qJw
+# Transform - triggers only on publishing configuration, but it does not work for local Debug/Release configuration;
 
 Web Tools 2012.2 - web.config transforms (VS2010-now)
 
