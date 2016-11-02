@@ -8,6 +8,13 @@ Implementation:
 
 Validation
 
+1. Section;
+2. Section with attributes;
+3. Section with collection of default (add/remove/clear) elements;
+4. Section with renamed collection elements;
+5. Section with nested collections;
+6. Group + above;
+
 ## Nested Collections
 
 http://stackoverflow.com/questions/5661544/correct-implementation-of-a-custom-config-section-with-nested-collections
