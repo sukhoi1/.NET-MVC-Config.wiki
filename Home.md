@@ -1,3 +1,5 @@
+> Go to: https://github.com/sukhoi1/.NET-MVC/wiki/2.-Configuration
+
 # Terminology
 
 * Configuration sections - XML elements that have one or more elements;
