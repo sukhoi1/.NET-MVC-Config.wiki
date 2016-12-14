@@ -1,4 +1,4 @@
-> Lab-project: https://github.com/sukhoi1/.NET-MVC/wiki/2.-Configuration
+> Go to: https://github.com/sukhoi1/.NET-MVC/wiki/2.-Configuration
 
 # Terminology
 
